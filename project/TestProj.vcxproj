@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="MSVC142 Win32 Debug Default|Win32">
+      <Configuration>MSVC142 Win32 Debug Default</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MSVC142 Win32 Release Default|Win32">
+      <Configuration>MSVC142 Win32 Release Default</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MSVC142 Win64 Debug Default|Win32">
+      <Configuration>MSVC142 Win64 Debug Default</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MSVC142 Win64 Release Default|Win32">
+      <Configuration>MSVC142 Win64 Release Default</Configuration>
+      <Platform>Win32</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="..\TestProj\TestClass1.cpp" />
+    <CustomBuild Include="..\TestProj\TestClass1.hpp" />
+    <CustomBuild Include="..\TestProj\TestClass2.cpp" />
+    <CustomBuild Include="..\TestProj\TestClass2.hpp" />
+    <CustomBuild Include="..\TestProj\TestProj.bff" />
+    <CustomBuild Include="..\TestProj\TestProj.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{f16ad76a-6c94-4f93-bc2a-7f5284b7d434}</ProjectGuid>
+    <Keyword>MakeFileProj</Keyword>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win32 Debug Default|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win32 Release Default|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win64 Debug Default|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win64 Release Default|Win32'" Label="Configuration">
+    <ConfigurationType>Makefile</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v142</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win32 Debug Default|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win32 Release Default|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win64 Debug Default|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win64 Release Default|Win32'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win32 Debug Default|Win32'">
+    <NMakeBuildCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cacheread -cachewrite -dist -j10 -nostoponerror TestProj-MSVC142-Win32-Debug-Default</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cachewrite -dist -j10 -nostoponerror -clean TestProj-MSVC142-Win32-Debug-Default</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cacheread -cachewrite -dist -j10 -nostoponerror Clean-TestProj-MSVC142-Win32-Debug-Default</NMakeCleanCommandLine>
+    <NMakeOutput>$(SolutionDir)./MSVC142-Win32-Debug-Default/TestProj.lib</NMakeOutput>
+    <NMakePreprocessorDefinitions>_MBCS;_CRT_SECURE_NO_WARNINGS;_SCL_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;NOMINMAX;WIN32;_WINSOCK_DEPRECATED_NO_WARNINGS;_WIN32_WINNT=0x0601;_DEBUG;BOOST_ALL_NO_LIB;BOOST_ASIO_DISABLE_BUFFER_DEBUGGING;BOOST_ASIO_ENABLE_CANCELIO;BOOST_MULTI_INDEX_ENABLE_INVARIANT_CHECKING;BOOST_MULTI_INDEX_ENABLE_SAFE_MODE;</NMakePreprocessorDefinitions>
+    <NMakeIncludeSearchPath>C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Tools\MSVC\14.29.30133\include;C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Tools\MSVC\14.29.30133\atlmfc\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\shared;..\;</NMakeIncludeSearchPath>
+    <AdditionalOptions> /nologo /c /W3 /std:c++20 /Zc:char8_t- /EHsc /GS /permissive- /Zc:lambda /Zc:__cplusplus /bigobj /utf-8 /Fo /MTd /Od /Oy- /RTC1 /Z7 /wd4250 /we4099 /we4150 /we4172 /we4473 /we4475 /we4715 /we4777 /we4103 /we4130 /we4263 /we4264 /we4369 /we4390 /we4474 /we4476 /we4554 /we4700 /we4717 /we4839 /we4840 /we5038 /WX /we4062 /we4100 /we4189 /w34996</AdditionalOptions>
+    <IntDir>$(Configuration)</IntDir>
+    <OutDir>$(Configuration)</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win32 Release Default|Win32'">
+    <NMakeBuildCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cacheread -cachewrite -dist -j10 TestProj-MSVC142-Win32-Release-Default</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cachewrite -dist -j10 -clean TestProj-MSVC142-Win32-Release-Default</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cacheread -cachewrite -dist -j10 Clean-TestProj-MSVC142-Win32-Release-Default</NMakeCleanCommandLine>
+    <NMakeOutput>$(SolutionDir)./MSVC142-Win32-Release-Default/TestProj.lib</NMakeOutput>
+    <NMakePreprocessorDefinitions>_MBCS;_CRT_SECURE_NO_WARNINGS;_SCL_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;NOMINMAX;WIN32;_WINSOCK_DEPRECATED_NO_WARNINGS;_WIN32_WINNT=0x0601;NDEBUG;ENABLE_VMPROTECT_BUILD;BOOST_ALL_NO_LIB;BOOST_ASIO_DISABLE_BUFFER_DEBUGGING;BOOST_ASIO_ENABLE_CANCELIO;</NMakePreprocessorDefinitions>
+    <NMakeIncludeSearchPath>C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Tools\MSVC\14.29.30133\include;C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Tools\MSVC\14.29.30133\atlmfc\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\shared;..\;</NMakeIncludeSearchPath>
+    <AdditionalOptions> /nologo /c /W3 /std:c++20 /Zc:char8_t- /EHsc /GS /permissive- /Zc:lambda /Zc:__cplusplus /bigobj /utf-8 /Fo /MT /O2 /Oy- /Oi /Gy /Gw /Zo /Z7 /wd4250 /we4099 /we4150 /we4172 /we4473 /we4475 /we4715 /we4777 /we4103 /we4130 /we4263 /we4264 /we4369 /we4390 /we4474 /we4476 /we4554 /we4700 /we4717 /we4839 /we4840 /we5038 /WX /we4062 /we4100 /we4189 /w34996</AdditionalOptions>
+    <IntDir>$(Configuration)</IntDir>
+    <OutDir>$(Configuration)</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win64 Debug Default|Win32'">
+    <NMakeBuildCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cacheread -cachewrite -dist -j10 -nostoponerror TestProj-MSVC142-Win64-Debug-Default</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cachewrite -dist -j10 -nostoponerror -clean TestProj-MSVC142-Win64-Debug-Default</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cacheread -cachewrite -dist -j10 -nostoponerror Clean-TestProj-MSVC142-Win64-Debug-Default</NMakeCleanCommandLine>
+    <NMakeOutput>$(SolutionDir)./MSVC142-Win64-Debug-Default/TestProj.lib</NMakeOutput>
+    <NMakePreprocessorDefinitions>_WIN64=1;_M_AMD64=100;_M_X64=100;_MBCS;_CRT_SECURE_NO_WARNINGS;_SCL_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;NOMINMAX;WIN32;_WINSOCK_DEPRECATED_NO_WARNINGS;_WIN32_WINNT=0x0601;_DEBUG;BOOST_ALL_NO_LIB;BOOST_ASIO_DISABLE_BUFFER_DEBUGGING;BOOST_ASIO_ENABLE_CANCELIO;BOOST_MULTI_INDEX_ENABLE_INVARIANT_CHECKING;BOOST_MULTI_INDEX_ENABLE_SAFE_MODE;</NMakePreprocessorDefinitions>
+    <NMakeIncludeSearchPath>C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Tools\MSVC\14.29.30133\include;C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Tools\MSVC\14.29.30133\atlmfc\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\shared;..\;</NMakeIncludeSearchPath>
+    <AdditionalOptions> /nologo /c /W3 /std:c++20 /Zc:char8_t- /EHsc /GS /permissive- /Zc:lambda /Zc:__cplusplus /bigobj /utf-8 /Fo /MTd /Od /Oy- /RTC1 /Z7 /wd4250 /we4099 /we4150 /we4172 /we4473 /we4475 /we4715 /we4777 /we4103 /we4130 /we4263 /we4264 /we4369 /we4390 /we4474 /we4476 /we4554 /we4700 /we4717 /we4839 /we4840 /we5038 /WX /we4062 /we4100 /we4189 /w34996</AdditionalOptions>
+    <IntDir>$(Configuration)</IntDir>
+    <OutDir>$(Configuration)</OutDir>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win64 Release Default|Win32'">
+    <NMakeBuildCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cacheread -cachewrite -dist -j10 TestProj-MSVC142-Win64-Release-Default</NMakeBuildCommandLine>
+    <NMakeReBuildCommandLine>cd $(SolutionDir) &amp; "fbuild/bin/windows/FBuild.exe" -config fbuild.bff -ide -cachewrite -dist -j10 -clean TestProj-MSVC142-Win64-Release-Default</NMakeReBuildCommandLine>
+    <NMakeCleanCommandLine>cd $(SolutionDir) &amp; "build/bin/windows/FBuild.exe" -config fbuild.bff -ide -cacheread -cachewrite -dist -j10 Clean-TestProj-MSVC142-Win64-Release-Default</NMakeCleanCommandLine>
+    <NMakeOutput>$(SolutionDir)./MSVC142-Win64-Release-Default/TestProj.lib</NMakeOutput>
+    <NMakePreprocessorDefinitions>_WIN64=1;_M_AMD64=100;_M_X64=100;_MBCS;_CRT_SECURE_NO_WARNINGS;_SCL_SECURE_NO_WARNINGS;WIN32_LEAN_AND_MEAN;NOMINMAX;WIN32;_WINSOCK_DEPRECATED_NO_WARNINGS;_WIN32_WINNT=0x0601;NDEBUG;ENABLE_VMPROTECT_BUILD;BOOST_ALL_NO_LIB;BOOST_ASIO_DISABLE_BUFFER_DEBUGGING;BOOST_ASIO_ENABLE_CANCELIO;</NMakePreprocessorDefinitions>
+    <NMakeIncludeSearchPath>C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Tools\MSVC\14.29.30133\include;C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\VC\Tools\MSVC\14.29.30133\atlmfc\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\ucrt;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\um;C:\Program Files (x86)\Windows Kits\10\include\10.0.19041.0\shared;..\;</NMakeIncludeSearchPath>
+    <AdditionalOptions> /nologo /c /W3 /std:c++20 /Zc:char8_t- /EHsc /GS /permissive- /Zc:lambda /Zc:__cplusplus /bigobj /utf-8 /Fo /MT /O2 /Oy- /Oi /Gy /Gw /Zo /Z7 /GL /wd4250 /we4099 /we4150 /we4172 /we4473 /we4475 /we4715 /we4777 /we4103 /we4130 /we4263 /we4264 /we4369 /we4390 /we4474 /we4476 /we4554 /we4700 /we4717 /we4839 /we4840 /we5038 /WX /we4062 /we4100 /we4189 /w34996</AdditionalOptions>
+    <IntDir>$(Configuration)</IntDir>
+    <OutDir>$(Configuration)</OutDir>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win32 Debug Default|Win32'">
+    <BuildLog>
+      <Path />
+    </BuildLog>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win32 Release Default|Win32'">
+    <BuildLog>
+      <Path />
+    </BuildLog>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win64 Debug Default|Win32'">
+    <BuildLog>
+      <Path />
+    </BuildLog>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MSVC142 Win64 Release Default|Win32'">
+    <BuildLog>
+      <Path />
+    </BuildLog>
+  </ItemDefinitionGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+  <Import Condition="'$(ConfigurationType)' == 'Makefile' and Exists('$(VCTargetsPath)\Platforms\$(Platform)\SCE.Makefile.$(Platform).targets')" Project="$(VCTargetsPath)\Platforms\$(Platform)\SCE.Makefile.$(Platform).targets" />
+  <Import Condition="'$(ConfigurationType)' == 'Makefile' and '$(AndroidAPILevel)' != '' and Exists('$(VCTargetsPath)\Application Type\$(ApplicationType)\$(ApplicationTypeRevision)\Android.Common.targets')" Project="$(VCTargetsPath)\Application Type\$(ApplicationType)\$(ApplicationTypeRevision)\Android.Common.targets" />
+</Project>

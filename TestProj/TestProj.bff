@@ -1,0 +1,26 @@
+#once
+
+{
+	.ProjectName = 'TestProj'
+	.ProjectPath = '$RepoPath_TC3$/$ProjectName$'
+
+	.Warnings = 'Maximal'
+	.SourcePath = .ProjectPath
+
+	.ProjectConfigs = {}
+
+	ForEach(.Cfg in .Configs)
+	{
+		Using(.Cfg)
+		^"Projects_$Toolchain$_$Platform$_$Config$_$Trait$" + .ProjectName
+		.TargetName = '$ProjectName$$LIBSuffix$'
+#include "../common/commonlibs/fbuild/update_config.bff"
+
+#include "../common/commonlibs/fbuild/gen_def_obj.bff"
+		Alias('Compile-$ProjectName$-$Toolchain$-$Platform$-$Config$-$Trait$') { .Targets = .LibrarianAdditionalInputs }
+
+		Library('$ProjectName$-$Toolchain$-$Platform$-$Config$-$Trait$') {}
+	}
+
+#include "../common/commonlibs/fbuild/gen_ide_project.bff"
+}
